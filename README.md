@@ -1,4 +1,3 @@
-
 # CareerTrack – Internship Application Tracker
 
 CareerTrack is a full-stack MERN application designed to help students organize, manage, and track their internship applications from a single dashboard.
@@ -85,8 +84,8 @@ internship-tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd internship-tracker
+git clone https://github.com/2400080236/careertrack-internship-tracker.git
+cd careertrack-internship-tracker
 ```
 
 ### 2. Install frontend dependencies
@@ -188,9 +187,38 @@ All internship endpoints require JWT authentication using a Bearer token.
 - Environment variables for sensitive configuration
 - Input validation through Mongoose schemas
 
-## CodeZero Usage
+## CodeZero AI-Assisted Development Activities
 
-This section will document the actual CodeZero activities performed during project development, including prompts, tasks, and outcomes.
+### Activity 1: Project Architecture Analysis
+
+- Used CodeZero to analyze the CareerTrack MERN stack architecture.
+- Reviewed frontend, backend, MongoDB integration, JWT authentication, and project structure.
+- Independently verified the explanation against the source files.
+
+### Activity 2: Security and Error Handling Review
+
+- Used CodeZero to review password hashing, JWT authentication, protected routes, user data isolation, input validation, and error handling.
+- Identified security strengths and possible improvements.
+- Reviewed the relevant middleware, routes, models, and frontend implementation.
+
+### Activity 3: Application Testing Checklist
+
+- Used CodeZero to generate a manual testing checklist.
+- Covered registration, login, invalid credentials, internship CRUD operations, search, filtering, protected routes, and cross-user data isolation.
+- Executed manual tests and recorded the observed results.
+
+### Manual Testing Results
+
+| Test Case | Result |
+|---|---|
+| Registration and Login | Passed |
+| Invalid Login | Passed |
+| Add Internship | Passed |
+| Edit Internship | Passed |
+| Delete Internship | Passed |
+| Search and Filter | Passed |
+| Protected API Access | Passed |
+| Cross-user Data Isolation | Passed |
 
 ## Future Enhancements
 
